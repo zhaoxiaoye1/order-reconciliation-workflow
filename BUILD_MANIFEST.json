@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-20",
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 50,
+      "sha256": "3fbfe10fb014a532bed6c2dbb6aa3c46eecd977387c315aeb7a812e081641c1a"
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "DATA_NOTES.md",
+      "bytes": 301,
+      "sha256": "a8c64a7dc00c7660d19874dec927ce53a584f894af30ca8156df14461c641159"
+    },
+    {
+      "file": "docs/.nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/assets/demo.png",
+      "bytes": 118162,
+      "sha256": "70ace79d1f2d9d5b3cb474aa44e5592f2c8c7baadea074c047093e761a442e9b"
+    },
+    {
+      "file": "docs/assets/mobile.png",
+      "bytes": 72437,
+      "sha256": "da3899315315a03b456e4c1ebc5112cc0ced564a5e3da9eb8891af2285ac07e8"
+    },
+    {
+      "file": "docs/assets/preview.png",
+      "bytes": 181889,
+      "sha256": "6ff87f48640f5178b05e72ef875078f6440c97f519a5015aed9a3ba3eaa75556"
+    },
+    {
+      "file": "docs/examples/delivery_demo.xlsx",
+      "bytes": 5180,
+      "sha256": "19a9b99e8f8dff109b830bbc49f50485601f1e74c322985e7312a5cb42bab7da"
+    },
+    {
+      "file": "docs/examples/orders.xlsx",
+      "bytes": 5797,
+      "sha256": "47bdb39439496e5d771d280ebfe558b6ecfa042997367a753a0f1a174997560e"
+    },
+    {
+      "file": "docs/examples/profit_and_receivables.xlsx",
+      "bytes": 5942,
+      "sha256": "25361efedde8142b0ef200b41a9ca040b92bb49cfd329334710709585bc64e58"
+    },
+    {
+      "file": "docs/examples/演示研究院-A组.xlsx",
+      "bytes": 8355,
+      "sha256": "fbe35cf6ef5098a5ccb111599021fc1c3c9e4634e616fce98d8b45c989411699"
+    },
+    {
+      "file": "docs/examples/演示研究院-B组.xlsx",
+      "bytes": 8260,
+      "sha256": "bd0b7e9eca0c400080319c8dea72ee4f39a73574700a30abb2a2f413779b7ddf"
+    },
+    {
+      "file": "docs/index.html",
+      "bytes": 11198,
+      "sha256": "46b162e565bafcb54d47d4198422b5834e5f1dffcecc504b01d63302486b0504"
+    },
+    {
+      "file": "docs/style.css",
+      "bytes": 6392,
+      "sha256": "b102c5da4a0ff76c624160b04f42d5e266803d8e6a9ac400abe656eaad5638ab"
+    },
+    {
+      "file": "examples/browser-statement.csv",
+      "bytes": 136,
+      "sha256": "60d24b01c2b72bcfcdf16b75c19c5418f31aedde4a1d15d7db2f03877446f71f"
+    },
+    {
+      "file": "examples/delivery_demo.xlsx",
+      "bytes": 5180,
+      "sha256": "19a9b99e8f8dff109b830bbc49f50485601f1e74c322985e7312a5cb42bab7da"
+    },
+    {
+      "file": "examples/orders.xlsx",
+      "bytes": 5797,
+      "sha256": "47bdb39439496e5d771d280ebfe558b6ecfa042997367a753a0f1a174997560e"
+    },
+    {
+      "file": "examples/profit_and_receivables.xlsx",
+      "bytes": 5942,
+      "sha256": "25361efedde8142b0ef200b41a9ca040b92bb49cfd329334710709585bc64e58"
+    },
+    {
+      "file": "examples/演示研究院-A组.xlsx",
+      "bytes": 8355,
+      "sha256": "fbe35cf6ef5098a5ccb111599021fc1c3c9e4634e616fce98d8b45c989411699"
+    },
+    {
+      "file": "examples/演示研究院-B组.xlsx",
+      "bytes": 8260,
+      "sha256": "bd0b7e9eca0c400080319c8dea72ee4f39a73574700a30abb2a2f413779b7ddf"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1855,
+      "sha256": "4b246f0998bb1f59bb69a87eaeba3e18c38f1d6de60758a63b95b0124f640d8a"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 25,
+      "sha256": "aeaa881c2aa6d48f13e910ed16fe06f2487dbd7035b892272c0a639b5fc061a1"
+    },
+    {
+      "file": "src/make_group_statements.py",
+      "bytes": 31863,
+      "sha256": "dbe40b7d72835028c2beb43844ff078998d798cedcf9db74674f9fbb2a4ab8df"
+    },
+    {
+      "file": "src/make_statement.py",
+      "bytes": 10896,
+      "sha256": "2635dab152c7e6aff774e46f5fb10d755d7e47905fe0091e940ec692ad9b3afd"
+    },
+    {
+      "file": "src/profit_analysis.py",
+      "bytes": 11452,
+      "sha256": "656fbc5fe1bd352c05e7a7b1ba3bac3da6436f0e26c1997d6773eb6d9aae878a"
+    },
+    {
+      "file": "src/run_demo.py",
+      "bytes": 772,
+      "sha256": "852f28fef9c8124f340e6d0f8b0a74332b618548e64d82eeefa9a1987dcdba82"
+    },
+    {
+      "file": "VERIFICATION.json",
+      "bytes": 601,
+      "sha256": "969c1294e8d8cadb791097dfbd681cfcc8c447921d1ac2674d8017484c6966aa"
+    }
+  ]
+}

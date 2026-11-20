@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-20",
+  "browser": {
+    "repo": "order-reconciliation-workflow",
+    "desktop": "1440x1000",
+    "mobile": "390x844",
+    "horizontal_overflow": false,
+    "page_errors": []
+  },
+  "scope": "Playwright on local HTTP server, Chrome headless. Desktop 1440x1000 and mobile 390x844. No page-level horizontal overflow or uncaught page errors.",
+  "numerical_checks": {
+    "operating_profit_yuan": 285,
+    "sales_unpaid_yuan": 350,
+    "advance_separate_yuan": 360,
+    "paid_toggle_removes_receivable": true,
+    "advance_toggle_removes_operating_profit": true
+  }
+}
