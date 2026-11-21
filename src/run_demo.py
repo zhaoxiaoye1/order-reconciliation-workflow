@@ -14,3 +14,7 @@ for (unit, group), subset in df.groupby(["一级目录（单位）", "二级目�
 delivery = df[["产品", "品牌", "规格", "数量", "销售单价", "总价"]]
 delivery.to_excel(out / "delivery_demo.xlsx", index=False)
 print(out)
+
+from make_delivery_note import create_delivery_note
+for index, ((unit, group), subset) in enumerate(df.groupby(["一级目录（单位）", "二级目录（课题组）"], sort=True), 1):
+    create_delivery_note(root / "examples/delivery_template.xlsx", subset.copy(), f"DEMO-{index:03d}", out / f"delivery_note_{index:03d}.xlsx")
